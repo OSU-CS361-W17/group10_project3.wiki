@@ -1,0 +1,1 @@
+Please see our Sequence Diagram for Stage 3 at http://imgur.com/a/U0P6C.
