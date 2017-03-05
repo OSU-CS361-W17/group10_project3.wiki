@@ -1,7 +1,7 @@
 # Initial State
 **Liv Vitale**
 
-![Initial State](http://i.imgur.com/JZN5PCN.png)
+![Initial State](http://i.imgur.com/QRWf2Dd.png)
 
 # Expected Completed State
 **Name**
