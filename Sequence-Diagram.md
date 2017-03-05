@@ -1,1 +1,3 @@
-Please see our Sequence Diagram for Stage 3 at http://imgur.com/a/U0P6C.
+# Sequence Diagram
+**Nathan Love**
+![Sequence Diagram](http://i.imgur.com/QvMzPPq.jpg)
