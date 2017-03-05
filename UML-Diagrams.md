@@ -5,6 +5,10 @@
 
 # Expected Completed State
 **Brandon Thenell**
-![Initial State](http://i.imgur.com/VVjKh61.png)
+
+![Expected State](http://i.imgur.com/VVjKh61.png)
+
 # Actual Completed State
-**Name**
+**Max SChmidt**
+
+![Final State](http://imgur.com/YpwWUaB)
