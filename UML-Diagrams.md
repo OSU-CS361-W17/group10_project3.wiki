@@ -5,6 +5,6 @@
 
 # Expected Completed State
 **Brandon Thenell**
-![Initial State](http://i.imgur.com/QFh8S.png)
+![Initial State](http://i.imgur.com/VVjKh61.png)
 # Actual Completed State
 **Name**
