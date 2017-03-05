@@ -11,4 +11,4 @@
 # Actual Completed State
 **Max SChmidt**
 
-![Final State](http://imgur.com/YpwWUaB)
+![Actual State](http://imgur.com/YpwWUaB)
