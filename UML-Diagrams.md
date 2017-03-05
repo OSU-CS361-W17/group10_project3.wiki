@@ -9,6 +9,6 @@
 ![Expected State](http://i.imgur.com/VVjKh61.png)
 
 # Actual Completed State
-**Max SChmidt**
+**Max Schmidt**
 
 ![Actual State](http://i.imgur.com/YpwWUaB.png)
